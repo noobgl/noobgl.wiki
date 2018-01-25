@@ -286,6 +286,11 @@ import { CompressedTexture } from "noobgl";
 new CompressedTexture(context, data);
 ```
 
+* `context` the WebGL2 context of a canvas.
+* `source` an array buffer of a `WEBGL_compressed_texture_s3tc` compressed texture ([more informations](https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/compressedTexImage2D)).
+  - `DXT1`
+  - `DXT5`
+
 ## Extends
 
 The `CompressedTexture` class extends the `Texture` and inherits from all its properties and methods.
@@ -295,3 +300,4 @@ The `CompressedTexture` class extends the `Texture` and inherits from all its pr
 ```javascript
 .update()
 ```
+Update the texture on the gpu from the source.
