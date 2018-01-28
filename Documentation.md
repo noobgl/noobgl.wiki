@@ -18,4 +18,4 @@ import * as noobgl from "noobgl";
 * [Program](https://github.com/JordanDelcros/noobgl/wiki/Program)
 * [Shader](https://github.com/JordanDelcros/noobgl/wiki/Shader)
 * [Texture](https://github.com/JordanDelcros/noobgl/wiki/Texture)
-* [CompressedTexture](https://github.com/JordanDelcros/noobgl/wiki/Compressed-Texture)
+* [CompressedTexture](https://github.com/JordanDelcros/noobgl/wiki/CompressedTexture)
