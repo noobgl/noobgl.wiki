@@ -1,5 +1,3 @@
-# Program
-
 The program is the core of the rendering process, it must be feeded with shaders, attributes and uniforms to finaly perform a rendering onto the canvas.
 
 ## Import
