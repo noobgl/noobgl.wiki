@@ -1,6 +1,6 @@
 ## How to use
 
-`noobgl` and its modules are designed in `ES7` so all you needs to use them is an standard package `import`:
+`noobgl` and its modules are designed in `ES7` so all you needs to use them is a standard package `import`:
 
 ```javascript
 import { WebGL2, Program, Shader, Texture, CompressedTexture } from "noobgl";
