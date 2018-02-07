@@ -14,8 +14,8 @@ import * as noobgl from "noobgl";
 
 ## Classes
 
-* [WebGL2](https://github.com/JordanDelcros/noobgl/wiki/WebGL2)
-* [Program](https://github.com/JordanDelcros/noobgl/wiki/Program)
-* [Shader](https://github.com/JordanDelcros/noobgl/wiki/Shader)
-* [Texture](https://github.com/JordanDelcros/noobgl/wiki/Texture)
-* [CompressedTexture](https://github.com/JordanDelcros/noobgl/wiki/CompressedTexture)
+* [WebGL2](https://github.com/noobgl/noobgl/wiki/WebGL2)
+* [Program](https://github.com/noobgl/noobgl/wiki/Program)
+* [Shader](https://github.com/noobgl/noobgl/wiki/Shader)
+* [Texture](https://github.com/noobgl/noobgl/wiki/Texture)
+* [CompressedTexture](https://github.com/noobgl/noobgl/wiki/CompressedTexture)
